@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\OneDrive\\Desktop\\C\u002B\u002B\\Homework33\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D42EC03-7301-4B40-821A-CC4AB52DCD63}|Homework33.vcxproj|C:\\Users\\PC\\OneDrive\\Desktop\\C\u002B\u002B\\Homework33\\Homework33.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D42EC03-7301-4B40-821A-CC4AB52DCD63}|Homework33.vcxproj|solutionrelative:Homework33.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Homework33.cpp",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Desktop\\C\u002B\u002B\\Homework33\\Homework33.cpp",
+              "RelativeDocumentMoniker": "Homework33.cpp",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Desktop\\C\u002B\u002B\\Homework33\\Homework33.cpp",
+              "RelativeToolTip": "Homework33.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-25T13:04:11.034Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
